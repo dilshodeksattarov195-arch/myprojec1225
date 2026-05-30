@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorralculate",
+        "uuid": 7995575,
+        "checksum": "6ud98d"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
